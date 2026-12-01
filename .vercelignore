@@ -1,0 +1,11 @@
+.git
+.env
+.env.*
+.privado
+entrega
+test
+tests
+documentacao.pdf
+der.pdf
+scripts
+saep_db.sql
